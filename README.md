@@ -1,10 +1,10 @@
-# 📡 ReceiverDemo - Guide des Broadcast Receivers Android
+#  ReceiverDemo - Guide des Broadcast Receivers Android
 
 Bienvenue dans ce projet pédagogique ! L'objectif ici est de comprendre et de manipuler les différents types de **Broadcast Receivers** sur Android : Dynamique, Statique et Personnalisé.
 
 ---
 
-## 🚀 Fonctionnalités du Projet
+##  Fonctionnalités du Projet
 
 Ce TP illustre trois concepts clés :
 
@@ -14,7 +14,7 @@ Ce TP illustre trois concepts clés :
 
 ---
 
-## 📁 Structure du Projet
+##  Structure du Projet
 
 *   **`MainActivity.java`** : Le centre de contrôle. Permet d'activer/désactiver le receiver du mode avion et d'envoyer un broadcast personnalisé.
 *   **`AirplaneModeReceiver.java`** : Gère les changements d'état de la connexion (Mode Avion).
@@ -24,7 +24,7 @@ Ce TP illustre trois concepts clés :
 
 ---
 
-## 🛠 Comment tester ?
+##  Comment tester ?
 
 ### 1. Mode Avion (Dynamique)
 *   Ouvrez l'application.
@@ -42,12 +42,11 @@ Ce TP illustre trois concepts clés :
 
 ---
 
-## 💡 Points d'attention (Bonnes Pratiques)
+##  Points d'attention (Bonnes Pratiques)
 
 *   **Sécurité** : Nous utilisons `android:exported="false"` dans le Manifest pour éviter que d'autres applications ne piratent nos receivers.
 *   **Cycle de vie** : Toujours utiliser `unregisterReceiver()` dans `onDestroy()` pour éviter les fuites de mémoire (Memory Leaks).
 *   **Permissions** : N'oubliez pas la permission `RECEIVE_BOOT_COMPLETED` pour le receiver de démarrage.
 
----
-
-*Développé avec ❤️ pour apprendre les bases d'Android.*
+## Demonstartion video:
+![video](https://github.com/user-attachments/assets/dc3b761e-c435-460e-88ea-68830914526f)
